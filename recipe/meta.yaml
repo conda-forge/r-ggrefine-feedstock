@@ -1,4 +1,4 @@
-{% set version = "0.5.0" %}
+{% set version = "2.0.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/ggrefine_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ggrefine/ggrefine_{{ version }}.tar.gz
-  sha256: 93f4faaaa901265e984dbe735f0e90f37f0a5729a7a4799fa9d09f3b0e23d0d3
+  sha256: fd59dbabe386d2c569fad930472f3b47213f5a3f6318fb8ea8bbbf7689857c26
 
 build:
   number: 0
