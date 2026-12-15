@@ -3,7 +3,7 @@
 
 package:
   name: r-ggrefine
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 93f4faaaa901265e984dbe735f0e90f37f0a5729a7a4799fa9d09f3b0e23d0d3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
